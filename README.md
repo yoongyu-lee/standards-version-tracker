@@ -7,6 +7,26 @@
 
 ## 변경 내역
 
+### 2026-11-30
+
+#### Version updates
+- [W3C] VC Data Model: Draft Version: v2.1 (2026-10-22 Editor's Draft) → v2.1 (2026-11-29 Editor's Draft)
+
+#### Metadata changes
+- [W3C] VC Data Model: Draft metadata changed (logs/diffs/w3c_github_io_vc_data_model___metadata__20261130-170610.diff)
+- [ISO] ISO/IEC 18013-5:2021: Stable metadata changed (logs/diffs/status_iso_org_incidents_m96dk0c0v4z3__metadata__20261130-170615.diff)
+- [IETF] Selective Disclosure for JSON Web Tokens: Stable metadata changed (logs/diffs/www_rfc_editor_org_info_rfc9901___metadata__20261130-170620.diff); Discovered stable metadata changed (logs/diffs/www_rfc_editor_org_info_rfc9901___metadata__20261130-170621.diff)
+- [EU] EUDI Wallet Architecture and Reference Framework: Stable metadata changed (logs/diffs/eu_digital_identity_wallet_github_io_eudi_doc_architecture_and_reference_framework_2_7_3_architecture_and_reference_framework_main___metadata__20261130-170622.diff)
+
+<details>
+<summary>Content diffs (click to expand)</summary>
+
+- [W3C] VC Data Model: Draft: content changed (logs/diffs/w3c_github_io_vc_data_model___content__20261130-170610.diff)
+- [IETF] Selective Disclosure for JSON Web Tokens: Stable: content changed (logs/diffs/www_rfc_editor_org_info_rfc9901___content__20261130-170620.diff)
+
+</details>
+
+
 ### 2026-11-29
 
 #### Metadata changes
