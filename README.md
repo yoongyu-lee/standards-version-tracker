@@ -7,6 +7,21 @@
 
 ## 변경 내역
 
+### 2026-12-02
+
+#### Metadata changes
+- [ISO] ISO/IEC 18013-5:2021: Stable metadata changed (logs/diffs/status_iso_org_incidents_m96dk0c0v4z3__metadata__20261202-005819.diff)
+- [IETF] Selective Disclosure for JSON Web Tokens: Stable metadata changed (logs/diffs/www_rfc_editor_org_info_rfc9901___metadata__20261202-005822.diff)
+- [EU] EUDI Wallet Architecture and Reference Framework: Stable metadata changed (logs/diffs/eu_digital_identity_wallet_github_io_eudi_doc_architecture_and_reference_framework_2_7_3_architecture_and_reference_framework_main___metadata__20261202-005825.diff)
+
+<details>
+<summary>Content diffs (click to expand)</summary>
+
+- [IETF] SD-JWT-based Verifiable Credentials (SD-JWT VC): Draft: content changed (logs/diffs/datatracker_ietf_org_doc_html_draft_ietf_oauth_sd_jwt_vc_15__content__20261202-005824.diff)
+
+</details>
+
+
 ### 2026-11-30
 
 #### Version updates
