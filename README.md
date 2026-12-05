@@ -7,6 +7,25 @@
 
 ## 변경 내역
 
+### 2026-12-05
+
+#### Version updates
+- [W3C] Verifiable Credential Data Integrity: Draft Version: v1.1 (2026-11-16 Editor's Draft) → v1.1 (2026-12-04 Editor's Draft)
+
+#### Metadata changes
+- [W3C] Verifiable Credential Data Integrity: Draft metadata changed (logs/diffs/w3c_github_io_vc_data_integrity___metadata__20261205-163623.diff)
+- [ISO] ISO/IEC 18013-5:2021: Stable metadata changed (logs/diffs/status_iso_org_incidents_m96dk0c0v4z3__metadata__20261205-163627.diff)
+- [IETF] Selective Disclosure for JSON Web Tokens: Stable metadata changed (logs/diffs/www_rfc_editor_org_info_rfc9901___metadata__20261205-163631.diff); Discovered stable metadata changed (logs/diffs/www_rfc_editor_org_info_rfc9901___metadata__20261205-163632.diff)
+
+<details>
+<summary>Content diffs (click to expand)</summary>
+
+- [W3C] Verifiable Credential Data Integrity: Draft: content changed (logs/diffs/w3c_github_io_vc_data_integrity___content__20261205-163623.diff)
+- [OIDF] The OAuth 2.0 Authorization Framework (RFC 6749): Stable: content changed (logs/diffs/datatracker_ietf_org_doc_rfc6749___content__20261205-163628.diff)
+
+</details>
+
+
 ### 2026-12-04
 
 #### Metadata changes
