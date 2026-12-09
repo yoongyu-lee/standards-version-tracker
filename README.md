@@ -7,6 +7,20 @@
 
 ## 변경 내역
 
+### 2026-12-09
+
+#### Metadata changes
+- [ISO] ISO/IEC 18013-5:2021: Stable metadata changed (logs/diffs/status_iso_org_incidents_m96dk0c0v4z3__metadata__20261209-201020.diff)
+- [IETF] Selective Disclosure for JSON Web Tokens: Stable metadata changed (logs/diffs/www_rfc_editor_org_info_rfc9901___metadata__20261209-201024.diff); Discovered stable metadata changed (logs/diffs/www_rfc_editor_org_info_rfc9901___metadata__20261209-201026.diff)
+
+<details>
+<summary>Content diffs (click to expand)</summary>
+
+- [IETF] Selective Disclosure for JSON Web Tokens: Stable: content changed (logs/diffs/www_rfc_editor_org_info_rfc9901___content__20261209-201024.diff)
+
+</details>
+
+
 ### 2026-12-08
 
 #### Version updates
